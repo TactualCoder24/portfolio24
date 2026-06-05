@@ -16,7 +16,7 @@ const projects = [
     desc: 'All-in-one health-tech platform that won a ₹1 Lakh grant at Delhi Startup Yatra, selected among the top 100 startups. Supports 500+ active healthcare queries monthly with high-accuracy medical record organisation, automated patient-documentation workflows, and HIPAA-conscious data design.',
     lang: 'Python',
     topics: ['HealthTech', 'AI', 'Grant Winner', 'Full Stack'],
-    href: 'https://github.com/TactualCoder24/final-documedic-',
+    href: 'https://documedic.in',
     featured: true,
   },
   {
@@ -48,11 +48,11 @@ const projects = [
   },
   {
     id: '06',
-    name: 'Project 2427',
+    name: 'VidvaSAI',
     desc: 'A stealth personal project currently in development — pushing the limits of what a 19-year-old solo builder can ship. Details TBA. Watch this space.',
     lang: 'Multi',
     topics: ['Personal', 'Experimental', 'Stealth'],
-    href: 'https://github.com/TactualCoder24/project2427',
+    href: 'https://vidvasai.vercel.app/',
     featured: false,
   },
 ];
