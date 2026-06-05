@@ -19,10 +19,10 @@ export default function About() {
   }, []);
 
   const stats = [
-    { number: '8.83', label: 'CGPA at NSUT' },
     { number: '2+', label: 'Internships' },
     { number: '₹1L', label: 'Grant Won' },
     { number: '200+', label: 'FitBot Users' },
+    { number: 'NSUT', label: 'Delhi' },
   ];
 
   return (
@@ -49,8 +49,8 @@ export default function About() {
             </p>
 
             <p className="reveal reveal-delay-4">
-              Two internships in, an 8.52 CGPA at NSUT, and projects that have shipped and
-              actually landed — I'm just getting started.
+              Two internships in, real projects that have shipped and actually
+              landed — I'm just getting started.
             </p>
           </div>
 

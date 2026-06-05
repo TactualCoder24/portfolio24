@@ -33,7 +33,7 @@ export default function Education() {
             <div className="education-institution">
               Netaji Subhas University of Technology, Delhi
             </div>
-            <div className="education-period">Currently Enrolled · 2024 — 2028</div>
+            <div className="education-period">Currently Enrolled · 2024 — 2028 · <span style={{ color: 'var(--amber)' }}>CGPA: 8.83</span></div>
             <p className="education-detail">
               Studying mechanical systems, design, and engineering fundamentals at one of
               Delhi's top engineering universities — while simultaneously building software
