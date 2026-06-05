@@ -17,6 +17,7 @@ const projects = [
     lang: 'Python',
     topics: ['HealthTech', 'AI', 'Grant Winner', 'Full Stack'],
     href: 'https://documedic.in',
+    linkLabel: 'See Demo',
     featured: true,
   },
   {
@@ -26,6 +27,7 @@ const projects = [
     lang: 'Python',
     topics: ['AI', 'Discord Bot', 'Automation', 'NLP'],
     href: 'https://github.com/TactualCoder24/Mentibot',
+    linkLabel: 'View Repo',
     featured: false,
   },
   {
@@ -35,6 +37,7 @@ const projects = [
     lang: 'Python',
     topics: ['ML', 'PyTorch', 'Scikit-Learn', 'Training'],
     href: 'https://github.com/TactualCoder24/ai_modelmaking',
+    linkLabel: 'View Repo',
     featured: false,
   },
   {
@@ -44,6 +47,7 @@ const projects = [
     lang: 'AI/ML',
     topics: ['AI Agents', 'n8n', 'Automation', 'No-Code'],
     href: 'https://github.com/TactualCoder24/n8n-agents-',
+    linkLabel: 'View Repo',
     featured: false,
   },
   {
@@ -53,6 +57,7 @@ const projects = [
     lang: 'Multi',
     topics: ['Personal', 'Experimental', 'Stealth'],
     href: 'https://vidvasai.vercel.app/',
+    linkLabel: 'See Demo',
     featured: false,
   },
 ];
@@ -123,7 +128,7 @@ export default function Projects() {
                   rel="noreferrer"
                   className="project-link"
                 >
-                  View Repo →
+                  {proj.linkLabel} →
                 </a>
               </div>
             </div>
