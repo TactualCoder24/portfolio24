@@ -13,8 +13,8 @@ const projects = [
   {
     id: '01',
     name: 'DocuMedic',
-    desc: 'All-in-one health-tech platform that won a ₹1 Lakh grant at Delhi Startup Yatra, selected among the top 100 startups. Supports 500+ active healthcare queries monthly with high-accuracy medical record organisation, automated patient-documentation workflows, and HIPAA-conscious data design.',
-    lang: 'Python',
+    desc: 'All-stack health-tech platform that won a ₹1 Lakh grant at Delhi Startup Yatra and was selected among the top 100 startups. Supports 500+ active healthcare queries monthly with high-accuracy medical record organisation, automated patient-documentation workflows, and HIPAA-conscious data design across Python, web, and automation layers.',
+    lang: 'Multi',
     topics: ['HealthTech', 'AI', 'Grant Winner', 'Full Stack'],
     href: 'https://documedic.in',
     linkLabel: 'See Demo',
@@ -22,6 +22,16 @@ const projects = [
   },
   {
     id: '02',
+    name: 'Innfetch',
+    desc: 'Innfetch turns plant documents into plain-English answers. It reads manuals, work orders, SOPs, inspection reports, and regulations once, then helps field technicians, maintenance engineers, and compliance officers find the right answer fast with source-backed results.',
+    lang: 'Multi',
+    topics: ['Plant Ops', 'AI Search', 'Compliance', 'Demo'],
+    href: 'https://innfetch.vercel.app/',
+    linkLabel: 'Open Demo',
+    featured: true,
+  },
+  {
+    id: '03',
     name: 'FitBot',
     desc: 'AI-powered Discord fitness coach with 200+ active monthly users. Personalises workout routines, nutrition tips, and progress tracking — reducing fitness query response time by 60% through intelligent automation and natural language understanding.',
     lang: 'Python',
@@ -31,7 +41,7 @@ const projects = [
     featured: false,
   },
   {
-    id: '03',
+    id: '04',
     name: 'AI Model Making',
     desc: 'End-to-end AI model training and deployment pipeline — from dataset preparation to inference. Exploring practical machine learning with PyTorch and Scikit-Learn for real-world use cases.',
     lang: 'Python',
@@ -41,7 +51,7 @@ const projects = [
     featured: false,
   },
   {
-    id: '04',
+    id: '05',
     name: 'n8n AI Agents',
     desc: 'Intelligent multi-step automation agents built on n8n — orchestrating AI workflows, API integrations, and no-code automation pipelines for productivity and business logic.',
     lang: 'AI/ML',
