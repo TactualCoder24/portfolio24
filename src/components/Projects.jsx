@@ -9,6 +9,8 @@ const langColors = {
   Multi: '#a78bfa',
 };
 
+// Order matters for the 3-column grid: each featured card (spans 2) is
+// followed by one regular card so every row fills.
 const projects = [
   {
     id: '01',
@@ -22,6 +24,16 @@ const projects = [
   },
   {
     id: '02',
+    name: 'Vehicle Dynamics Simulator',
+    desc: 'Longitudinal vehicle dynamics simulator that computes braking distance, stopping time, axle load transfer, wheel lock-up, traction limits and standing-start acceleration. Served through a Flask API with an HTML front end, plus a Streamlit version and seven Matplotlib parameter studies.',
+    lang: 'Python',
+    topics: ['Simulation', 'Mechanical', 'Flask', 'Streamlit'],
+    href: 'https://github.com/TactualCoder24/mechanical-simulation',
+    linkLabel: 'View Repo',
+    featured: false,
+  },
+  {
+    id: '03',
     name: 'Innfetch',
     desc: 'Innfetch turns plant documents into plain-English answers. It reads manuals, work orders, SOPs, inspection reports, and regulations once, then helps field technicians, maintenance engineers, and compliance officers find the right answer fast with source-backed results.',
     lang: 'Multi',
@@ -31,7 +43,7 @@ const projects = [
     featured: true,
   },
   {
-    id: '03',
+    id: '04',
     name: 'FitBot',
     desc: 'AI-powered Discord fitness coach with 200+ active monthly users. Personalises workout routines, nutrition tips, and progress tracking — reducing fitness query response time by 60% through intelligent automation and natural language understanding.',
     lang: 'Python',
@@ -41,7 +53,17 @@ const projects = [
     featured: false,
   },
   {
-    id: '04',
+    id: '05',
+    name: 'Janadesh',
+    desc: "Election seat simulator for India's Lok Sabha (1951–2024) and 30+ state assemblies. Swing the vote, build alliances, and watch seats change hands on constituency maps; Monte Carlo odds mode gives seat ranges and majority chances, and any future election can be simulated. English and Hindi. Simulation only, not real results or forecasts.",
+    lang: 'HTML',
+    topics: ['Elections', 'Simulation', 'Data Viz', 'English + Hindi'],
+    href: 'https://janadesh-smoky.vercel.app',
+    linkLabel: 'See Demo',
+    featured: true,
+  },
+  {
+    id: '06',
     name: 'AI Model Making',
     desc: 'End-to-end AI model training and deployment pipeline — from dataset preparation to inference. Exploring practical machine learning with PyTorch and Scikit-Learn for real-world use cases.',
     lang: 'Python',
@@ -51,7 +73,17 @@ const projects = [
     featured: false,
   },
   {
-    id: '05',
+    id: '07',
+    name: 'HealLoop',
+    desc: 'Closed-loop predictive maintenance on all four NASA C-MAPSS turbofan subsets (FD001–FD004): ingest sensor streams, detect degradation, estimate calibrated remaining useful life, triage, and auto-create work orders. No LLM anywhere — the agent is plain Python rules, with a human always making the safe-stop call. Built with LightGBM, MLflow, Streamlit and Docker.',
+    lang: 'Python',
+    topics: ['Predictive Maintenance', 'MLOps', 'NASA C-MAPSS', 'Streamlit'],
+    href: 'https://github.com/TactualCoder24/-HealLoop',
+    linkLabel: 'View Repo',
+    featured: true,
+  },
+  {
+    id: '08',
     name: 'n8n AI Agents',
     desc: 'Intelligent multi-step automation agents built on n8n — orchestrating AI workflows, API integrations, and no-code automation pipelines for productivity and business logic.',
     lang: 'AI/ML',
@@ -61,7 +93,17 @@ const projects = [
     featured: false,
   },
   {
-    id: '06',
+    id: '09',
+    name: 'IPL Analytics 2026',
+    desc: 'Full-stack IPL analytics dashboard. Random Forest models trained on ball-by-ball data from every season, served through a FastAPI backend and a React + TypeScript frontend — team strength scores, player and venue insights, and a live win-probability and final-score predictor.',
+    lang: 'Multi',
+    topics: ['ML', 'FastAPI', 'React', 'Sports Analytics'],
+    href: 'https://github.com/TactualCoder24/ipl2026',
+    linkLabel: 'View Repo',
+    featured: true,
+  },
+  {
+    id: '10',
     name: 'VidvaSAI',
     desc: 'A stealth personal project currently in development — pushing the limits of what a 19-year-old solo builder can ship. Details TBA. Watch this space.',
     lang: 'Multi',
