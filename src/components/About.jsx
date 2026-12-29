@@ -36,7 +36,7 @@ export default function About() {
             </h2>
 
             <p className="reveal reveal-delay-2">
-              I'm <strong>Apaar Shakti Kocher</strong> — a 19-year-old AI/ML engineer and developer
+              I'm <strong>Apaar Shakti Kocher</strong> — a 20-year-old AI/ML engineer and developer
               from <span className="about-highlight">NSUT Delhi</span>. Driven by a passion for
               transforming ideas into digital realities, I'm constantly exploring and mastering
               emerging technologies.

@@ -728,27 +728,29 @@ section {
   margin-bottom: 1.5rem;
 }
 
+.project-tech {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.7;
+  color: var(--white-dim);
+  padding-top: 1rem;
+  margin-bottom: 1rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.project-tech-label {
+  display: block;
+  font-size: 0.6rem;
+  color: var(--amber);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
 .project-footer {
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
   align-items: center;
-  margin-top: auto;
-}
-
-.project-lang {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  color: var(--white-dim);
-  letter-spacing: 0.08em;
-}
-
-.lang-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
 }
 
 .project-link {
@@ -1156,7 +1158,9 @@ section {
     gap: 1.25rem;
   }
 
-  .project-card.featured {
+  /* Odd number of regular cards: stretch the last so the 2-column grid fills */
+  .project-card.featured,
+  .project-card:last-child {
     grid-column: span 2;
   }
 
@@ -1272,7 +1276,8 @@ section {
     gap: 1rem;
   }
 
-  .project-card.featured {
+  .project-card.featured,
+  .project-card:last-child {
     grid-column: span 1;
   }
 

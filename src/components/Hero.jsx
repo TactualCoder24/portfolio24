@@ -19,7 +19,7 @@ export default function Hero() {
         <div className="hero-role">
           <div className="hero-role-divider" />
           <p className="hero-role-text">
-            19-year-old AI/ML engineer & developer building intelligent systems
+            20-year-old AI/ML engineer & developer building intelligent systems
             that solve real problems. NSUT Mechanical Engineering student
             with a relentless drive to ship things that matter.
           </p>
